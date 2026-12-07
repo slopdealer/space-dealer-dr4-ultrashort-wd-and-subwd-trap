@@ -1,0 +1,23 @@
+audit_id,audit_group,cut_step,description,n_total,n_sub_wd_trap,pct_sub_wd_trap,n_unreliable_astrometry,pct_unreliable_astrometry,pct_sub_wd_eliminated,n_clean_benchmark_kept,pct_clean_benchmark_retained,median_g_mag,median_mg_abs,median_plx_snr,median_ruwe,median_aen_mas,median_c_star,median_n_g_epochs
+ALL_1568_CENSUS,COHORT,,Complete Gaia DR4 ultrashort WD/CV/sdOB census,1568,131,8.35,296,18.88,,940,,18.405,12.106,42.15,1.021,0.0,0.095,73.0
+LOCUS_WD_COOLING_SEQ,COHORT,,WD cooling sequence locus (M_G >= 10),1398,131,9.37,276,19.74,,874,,18.618,12.363,40.96,1.017,0.0,0.09,73.0
+LOCUS_CV_AMCVN_GAP,COHORT,,CV / AM CVn gap locus (7 <= M_G < 10),100,0,0.0,18,18.0,,54,,15.452,9.103,162.72,1.034,0.067,0.096,77.0
+LOCUS_SUBDWARF_HOT,COHORT,,Hot subdwarf locus (4 <= M_G < 7),70,0,0.0,2,2.86,,12,,13.96,5.152,35.01,2.03,0.385,1.119,37.0
+FAINT_G_GE_20P0,COHORT,,"Faint tail G >= 20.0 across N=1,568",240,103,42.92,120,50.0,,41,,20.517,14.404,7.97,1.124,2.432,0.812,34.0
+FAINT_G_GE_20P4,COHORT,,"Extreme faint tail G >= 20.4 across N=1,568",150,93,62.0,98,65.33,,11,,20.688,16.112,7.29,1.289,5.196,1.264,23.0
+SUBWD_TRAP_ALL_131,COHORT,,All Sub-WD trap sources (M_G > 13.8 + 2.5*clip(BP-RP)),131,131,100.0,121,92.37,,0,,20.691,17.103,7.29,2.094,10.521,9.536,16.0
+NAIVE_TOP15_WD_AMP,COHORT,,Naive top-15 amplitude-sorted WD_COOLING_SEQ (unfiltered),15,9,60.0,13,86.67,,1,,19.341,17.529,9.09,6.503,26.922,19.745,21.0
+NAIVE_TOP100_WD_AMP,COHORT,,Naive top-100 amplitude-sorted WD_COOLING_SEQ (unfiltered),100,52,52.0,72,72.0,,4,,19.931,15.295,8.0,3.216,12.619,5.933,23.0
+ENRICHED_126_ALL,ENRICHED_SLICE,,Wave 4 multi-archive enriched slice (126 targets),126,25,19.84,32,25.4,,76,,18.119,11.962,42.79,1.031,0.049,0.116,68.0
+ENRICHED_87_NON_VSX,ENRICHED_SLICE,,Wave 4 enriched non-VSX subset (87 targets),87,23,26.44,29,33.33,,44,,18.723,12.476,35.52,1.055,0.182,0.259,58.0
+ENRICHED_WCH_45,ENRICHED_SLICE,,Enriched WD_COOLING_HIGHAMP bucket (45 targets),45,25,55.56,31,68.89,,6,,20.56,15.118,7.06,1.244,3.904,1.002,20.0
+ENRICHED_WCH_TOP15_EP,ENRICHED_SLICE,,Naive top-15 amplitude-sorted WD_COOLING_HIGHAMP epoch-checked (14/15 = 93.3% trap!),15,14,93.33,13,86.67,,0,,20.699,16.475,7.06,1.362,6.012,0.824,17.0
+ENRICHED_WCH_TOP15_NONVSX,ENRICHED_SLICE,,Top-15 non-VSX amplitude-sorted WD_COOLING_HIGHAMP (14/15 = 93.3% trap!),15,14,93.33,13,86.67,,0,,20.699,16.475,7.06,1.362,6.012,0.824,17.0
+ENRICHED_WD_ULTRASHORT_45,ENRICHED_SLICE,,Enriched WD_ULTRASHORT_LT2HR bucket (45 targets; 0% sub-WD trap),45,0,0.0,1,2.22,,40,,17.734,11.852,80.04,1.007,0.0,0.072,76.5
+SQL_STEP_0_RAW,SQL_LADDER,0,"Step 0: Raw N=1,568 WD/CV/sdOB sample",1568,131,8.35,296,18.88,0.0,940,100.0,18.405,12.106,42.15,1.021,0.0,0.095,73.0
+SQL_STEP_1_RELIABLE_ASTRO,SQL_LADDER,1,Step 1: unreliable_astrometry = False,1141,9,0.79,0,0.0,93.13,940,100.0,18.169,11.922,59.89,1.009,0.0,0.078,80.0
+SQL_STEP_2_PLX_SNR10,SQL_LADDER,2,Step 2: + parallax_over_error >= 10,1069,4,0.37,0,0.0,96.95,940,100.0,18.094,11.912,64.24,1.007,0.0,0.077,81.0
+SQL_STEP_3_G_LT_20,SQL_LADDER,3,Step 3: + phot_g_mean_mag < 20.0,1018,2,0.2,0,0.0,98.47,899,95.64,18.005,11.888,70.61,1.007,0.0,0.076,82.0
+SQL_STEP_4_RUWE_AEN,SQL_LADDER,4,Step 4: + ruwe < 1.4 AND astrometric_excess_noise < 0.5,886,1,0.11,0,0.0,99.24,862,91.7,18.031,11.9,78.91,1.0,0.0,0.073,84.0
+SQL_STEP_5_CSTAR_NOBS,SQL_LADDER,5,Step 5: + |C*| < 0.35 AND phot_g_n_obs >= 200 (100% trap elimination!),849,0,0.0,0,0.0,100.0,849,90.32,17.991,11.889,81.13,0.999,0.0,0.072,84.0
+SQL_ALT_PRESERVE_UM_WD,SQL_LADDER_ALT,6,Alt (no G<20 ceiling): reliable + plxSNR>=10 + RUWE<1.4 + AEN<0.5 + |C*|<0.35 + Nobs>=200 (retains 1.23 Msun 6844676417977418880!),882,1,0.11,0,0.0,99.24,881,93.72,18.057,11.907,76.68,0.999,0.0,0.072,84.0

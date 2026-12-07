@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "Triple-Survey Discovery of a 54.69-Minute Ultra-Massive Magnetic White-Dwarf Merger Remnant (PB 6365), a 2.84-Hour CV-Gap WD+M4V Reflection Binary (SBSS 0756+566), TESS-Resolved ZZ Ceti Pulsators, and Forensic Deconstruction of the 92% Faint-End Sub-WD Spurious-Parallax Trap in Gaia DR4 (AS-043)"
+message: "If you use these Gaia DR4 / ZTF / TESS white-dwarf and compact-binary catalogs, sub-WD spurious-parallax trap audits, or verification scripts, please cite this study."
+type: dataset
+authors:
+  - family-names: Russell
+    given-names: Sean
+    affiliation: "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia"
+date-released: 2026-12-07
+version: 1.0.0
+license: MIT
+url: "https://slopdealer.com/research/papers/as-043/"
+repository-code: "https://github.com/slopdealer/space-dealer-dr4-ultrashort-wd-and-subwd-trap"

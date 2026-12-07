@@ -1,0 +1,65 @@
+{
+  "study_id": "AS-043",
+  "repository": "space-dealer-dr4-ultrashort-wd-and-subwd-trap",
+  "author": "Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)",
+  "license": "MIT",
+  "line_endings": "LF",
+  "file_count": 11,
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "bytes": 2895,
+      "sha256": "c39cd77cd28cf2b8a6ae1bac9b7b775f5fddad45f12b72f996d74d60ab36aad2"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 863,
+      "sha256": "71de43d3b9adac12700176d3b8203b3066a92c290f765db1a72a17516d2c45bd"
+    },
+    {
+      "path": "figures/fig1_wd_hr_diagram_and_subwd_trap.png",
+      "bytes": 1439241,
+      "sha256": "921e94a7794c53cc57dd6c978aab7a82e411117bd0524cf8988aeffb5572eeb3"
+    },
+    {
+      "path": "figures/fig2_live_gaia66m_ztf_tess_compact_gallery.png",
+      "bytes": 2189648,
+      "sha256": "88aecee8366973b110fcf380996d3f9b25f21b99478049011fcadc767f54e1da"
+    },
+    {
+      "path": "figures/gold12_ultrashort_wd_cutout_sheet.png",
+      "bytes": 2886817,
+      "sha256": "b886efbd3475033213eac524ba811b5e03c40e9c3e2716d0af5f32beb850ecbd"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1138,
+      "sha256": "54889e8dc58429e9e9b8c21ccd831db22972f9009477d0301e287ecc8674b131"
+    },
+    {
+      "path": "README.md",
+      "bytes": 53610,
+      "sha256": "3dfd4edf1ccd2c3ad8d3f216bfd627f3b0da505c97420cbf4f2d55670604cc2a"
+    },
+    {
+      "path": "tables/as043_subwd_trap_audit.csv",
+      "bytes": 3718,
+      "sha256": "b44b6caf0cb00c72be826ae900cb2df6813067784233224de61085a618ccef11"
+    },
+    {
+      "path": "tables/as043_wd_enriched_126.csv",
+      "bytes": 51924,
+      "sha256": "deee273c7d24edea14e1873df77f7b38eb9c828f38bbbeb9ab2c41fc7d9af704"
+    },
+    {
+      "path": "tables/gold12_ultrashort_wd_and_cv_verified.csv",
+      "bytes": 10054,
+      "sha256": "c841d66a25794e41f75406d93534a1771702fed4cc2727959779740b48ca1fff"
+    },
+    {
+      "path": "verify_as043.py",
+      "bytes": 14968,
+      "sha256": "abb01e44b9f5d6d1829d0d48eb33f59c2695bd16744e5ea92cddb387e438f461"
+    }
+  ]
+}
