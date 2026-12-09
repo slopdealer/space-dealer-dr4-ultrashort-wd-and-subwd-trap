@@ -8,13 +8,13 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 2895,
-      "sha256": "c39cd77cd28cf2b8a6ae1bac9b7b775f5fddad45f12b72f996d74d60ab36aad2"
+      "bytes": 2748,
+      "sha256": "75f87a7ff35a121ae67c433eab1b88970f2cb7f3e85a68cf46661fa06566c37e"
     },
     {
       "path": "CITATION.cff",
-      "bytes": 863,
-      "sha256": "71de43d3b9adac12700176d3b8203b3066a92c290f765db1a72a17516d2c45bd"
+      "bytes": 716,
+      "sha256": "b4be9bb1cdcef2488ce956b03868d18c479b61d9b428f4b594eb468cb848f91f"
     },
     {
       "path": "figures/fig1_wd_hr_diagram_and_subwd_trap.png",
@@ -38,8 +38,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 58142,
-      "sha256": "7918a4f3a849f28c15950fc65be59ddb578fb9e6defcb8d4d69c83b234fddf46"
+      "bytes": 58212,
+      "sha256": "29d1784e56630bc829ff1dd02ad37a3882103b58c9d9c0878151121969038ee0"
     },
     {
       "path": "tables/as043_subwd_trap_audit.csv",
