@@ -4,6 +4,8 @@
 
 > **Correction notice (9 December 2026).** 1 object is relabelled after a SIMBAD re-check; prior designations are credited for 10 catalogued objects. See the [notice at the end of this file](#correction-notice-9-december-2026) and `tables/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
 
+> **Note (9 December 2026).** Some objects in this study have existing catalogue entries that the text does not mention. See [Further catalogue entries](#further-catalogue-entries-9-december-2026) below.
+
 ## Abstract
 
 White dwarfs and ultracompact interacting binaries are the densest stellar remnants in the Milky Way, packing the mass of the Sun into an Earth-sized sphere and orbiting or spinning on timescales of just minutes to a few hours. Finding the rarest fast-spinning merger remnants, period-gap post-common-envelope binaries, and pulsating ZZ Ceti stars inside Gaia Data Release 4 (DR4) promises a leap in compact-object astrophysics, because Gaia DR4 pairs sub-milliarcsecond parallaxes with complete 66-month multi-band light curves (`G`, `BP`, `RP`) and short-timescale variability metrics across the entire sky. Yet our deep multi-observatory audit reveals that naive searches for high-amplitude faint white-dwarf variables in Gaia DR4 run straight into a catastrophic trap: more than **92%** of the highest-amplitude faint candidates sitting below the white-dwarf cooling sequence are not exotic ultra-dense remnants at all, but faint crowded stars (including extragalactic stars inside the Triangulum Galaxy M33, Andromeda M31, NGC 253, NGC 2403, and Fornax dSph, plus globular-cluster cores and bright Tycho-star diffraction wings) whose corrupted parallaxes make them appear tens of thousands of times closer than they really are.
@@ -162,6 +164,16 @@ Photometric effective temperatures (`Teff`), radii (`R_WD`), masses (`M_WD`), an
 2. **Phase-Resolved Optical/NIR Spectroscopy of `#2 SBSS 0756+566` (`DR4 1081519288218904960`, `G = 16.61`, `P_orb = 2.84122 hr`, `Palomar DBSP / NOT ALFOSC / GTC OSIRIS`):** Measure radial-velocity semi-amplitudes (`K_WD` from Balmer lines, `K_2` from irradiated `H-alpha` / `Na I 8190 A` emission) across a single `2.84-hr` orbit to derive exact dynamical component masses (`M_WD`, `M_2`), orbital inclination, and gravitational-wave merger timescale into a cataclysmic variable.
 3. **High-Speed Aperture Photometry & Spectroscopy of `#3 GALEX J045400.1+622444` (`G = 18.65`) and ZZ Cetis `#4-#6` (`Palomar CHIMERA / NTT ULTRACAM / GTC HiPERCAM`):** `1-2 hr` high-cadence runs will resolve exact multi-mode ZZ Ceti asteroseismic frequencies (`#4`, `#5`, `#6`) free of TESS pixel dilution and catch the sharp eclipse ingress/egress and Balmer/He II disk lines of `#3`.
 4. **8-m Class Spectroscopy of Chandrasekhar-Edge `1.23 M_sun` Cool WD `#8 DR4 6844676417977418880` (`81.4 pc`, `G = 20.01`, `VLT X-Shooter / Keck LRIS`):** Test for C/H/He composition (`DA`/`DC`/`DQ`) and magnetic Zeeman splitting in a crystallized ultra-massive remnant right on the edge of the `1.2-1.3 M_sun` cooling pile-up.
+
+## Further catalogue entries (9 December 2026)
+
+The SIMBAD re-check recorded elsewhere in this file searched within 3 arcseconds of the Gaia 2016 position. That radius misses stars with large proper motions, and that re-check did not include the variable-star catalogues. A further check run on the same day found the additional entries below. The check searched SIMBAD at the year-2000 position of each star and matched positions against AAVSO VSX, the ASAS-SN variable star catalogue, the ZTF catalogue of periodic variables (Chen et al. 2020) and the Multiple Star Catalog (Tokovinin 2018).
+
+Where the text above describes one of these objects as uncatalogued, new, absent from VSX or unclassified, this table supersedes that description. The measurements reported in this study are not changed by this section.
+
+| Gaia DR4 source ID | Name used in this study | Existing entry | Catalogue | Listed type | Separation (arcsec) |
+|---|---|---|---|---|---|
+| `393745597931013120` | Gaia DR4 393745597931013120 | Gaia DR3 393745597921895424 | SIMBAD | white dwarf; 8 references | 0.00 |
 
 ## 5. Data Availability and Reproducibility
 
