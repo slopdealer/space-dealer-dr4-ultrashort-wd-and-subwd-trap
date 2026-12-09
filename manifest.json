@@ -8,13 +8,13 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 2748,
-      "sha256": "75f87a7ff35a121ae67c433eab1b88970f2cb7f3e85a68cf46661fa06566c37e"
+      "bytes": 2007,
+      "sha256": "e17a57102439727faf80b91a709ad8affc8b6e370816ee57aa8e6ed8119c6a8d"
     },
     {
       "path": "CITATION.cff",
       "bytes": 716,
-      "sha256": "b4be9bb1cdcef2488ce956b03868d18c479b61d9b428f4b594eb468cb848f91f"
+      "sha256": "0130c91855af2961210b2fd4f10b710eb57568b6584d0868e623a3378938cbca"
     },
     {
       "path": "figures/fig1_wd_hr_diagram_and_subwd_trap.png",
