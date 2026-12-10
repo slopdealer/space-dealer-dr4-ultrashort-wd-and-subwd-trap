@@ -4,17 +4,17 @@
   "author": "Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)",
   "license": "MIT",
   "line_endings": "LF",
-  "file_count": 11,
+  "file_count": 13,
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 2007,
-      "sha256": "e17a57102439727faf80b91a709ad8affc8b6e370816ee57aa8e6ed8119c6a8d"
+      "bytes": 2005,
+      "sha256": "08543511ad7761511daef61278c9f8f182f92c127e1c6b757e6e77b5ae7527e4"
     },
     {
       "path": "CITATION.cff",
       "bytes": 716,
-      "sha256": "0130c91855af2961210b2fd4f10b710eb57568b6584d0868e623a3378938cbca"
+      "sha256": "cb2f570a52d9eb83edd01a47ddacf08ac162036a15a83b4b50fbbd005209e1e8"
     },
     {
       "path": "figures/fig1_wd_hr_diagram_and_subwd_trap.png",
@@ -32,14 +32,19 @@
       "sha256": "b886efbd3475033213eac524ba811b5e03c40e9c3e2716d0af5f32beb850ecbd"
     },
     {
+      "path": "figures/lightcurve_check_20261210.png",
+      "bytes": 368927,
+      "sha256": "5ca4df65a159e50c690eb4f7331d2e2058818cec5b93d9e7670710b6c11acab9"
+    },
+    {
       "path": "LICENSE",
       "bytes": 1138,
       "sha256": "54889e8dc58429e9e9b8c21ccd831db22972f9009477d0301e287ecc8674b131"
     },
     {
       "path": "README.md",
-      "bytes": 58211,
-      "sha256": "785bc413359a2e0f82afb2a3d64c009e33f1543dc46231a021ad15ddd485a889"
+      "bytes": 60343,
+      "sha256": "0c00d049626edb10c89c542df3c5ded4a74566e22eeb651865cf0e098d72b3e0"
     },
     {
       "path": "tables/as043_subwd_trap_audit.csv",
@@ -55,6 +60,11 @@
       "path": "tables/gold12_ultrashort_wd_and_cv_verified.csv",
       "bytes": 10054,
       "sha256": "c841d66a25794e41f75406d93534a1771702fed4cc2727959779740b48ca1fff"
+    },
+    {
+      "path": "tables/lightcurve_check_20261210.csv",
+      "bytes": 376,
+      "sha256": "cfd0ac1ee763a51c41d84caab5df2f6582ff777dd1decc7f955f07372f342a69"
     },
     {
       "path": "verify_as043.py",

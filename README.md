@@ -8,6 +8,8 @@
 
 > **Note (9 December 2026).** Some objects in this study have existing catalogue entries that the text does not mention. See [Further catalogue entries](#further-catalogue-entries-9-december-2026) below.
 
+> **Light-curve check (10 December 2026).** ZTF light curves recover the periods reported for PB 6365 and SBSS 0756+566. The 8.90-min signal of SBSS 1406+521 cannot be tested with Gaia epoch photometry. See the [section in this file](#light-curve-check-10-december-2026), `tables/lightcurve_check_20261210.csv` and `figures/lightcurve_check_20261210.png`. Archived versions before 1.2.0 predate this check.
+
 ## Abstract
 
 White dwarfs and ultracompact interacting binaries are the densest stellar remnants in the Milky Way, packing the mass of the Sun into an Earth-sized sphere and orbiting or spinning on timescales of just minutes to a few hours. Finding the rarest fast-spinning merger remnants, period-gap post-common-envelope binaries, and pulsating ZZ Ceti stars inside Gaia Data Release 4 (DR4) promises a leap in compact-object astrophysics, because Gaia DR4 pairs sub-milliarcsecond parallaxes with complete 66-month multi-band light curves (`G`, `BP`, `RP`) and short-timescale variability metrics across the entire sky. Yet our deep multi-observatory audit reveals that naive searches for high-amplitude faint white-dwarf variables in Gaia DR4 run straight into a catastrophic trap: more than **92%** of the highest-amplitude faint candidates sitting below the white-dwarf cooling sequence are not exotic ultra-dense remnants at all, but faint crowded stars (including extragalactic stars inside the Triangulum Galaxy M33, Andromeda M31, NGC 253, NGC 2403, and Fornax dSph, plus globular-cluster cores and bright Tycho-star diffraction wings) whose corrupted parallaxes make them appear tens of thousands of times closer than they really are.
@@ -223,3 +225,24 @@ An error was found in the automated SIMBAD lookup used across this programme: it
 | `3261933481269274240` | Gaia DR4 3261933481269274240 | GALEX J032018.0-021806 | white dwarf | 5 | Status unchanged. |
 | `6844676417977418880` | Gaia DR4 6844676417977418880 | Gaia DR3 6844676417977418880 | white dwarf candidate | 3 | Status unchanged. |
 | `1962559162444308608` | Gaia DR4 1962559162444308608 | Gaia DR3 1962559162444308608 | white dwarf candidate | 2 | Status unchanged. |
+
+## Light-curve check (10 December 2026)
+
+ZTF light curves (2018 to 2025, g and r bands) recover the periodic signals reported in this study for two known white dwarfs. The Lafler-Kinman z values below compare the scatter of the folded light curve with the scatter at random trial periods.
+
+PB 6365 (Gaia DR4 `2533306985471073920`): 54.687 min, with z = 23 in g and 16 in r. The amplitude is about 0.06 mag in both bands (g to r ratio 0.85).
+
+SBSS 0756+566 (Gaia DR4 `1081519288218904960`): 2.8412 h, with z = 22 in g and 86 in r. The amplitude in g is 0.34 times that in r. A signal stronger in red light than in blue light fits the reflection reading of this study: the white dwarf dominates the blue light and dilutes the modulation, which comes from the heated face of a cooler companion.
+
+The 8.90-min signal reported for SBSS 1406+521 cannot be tested with Gaia DR4 epoch photometry. Twelve cycles last 106.8 min, almost exactly the 106.5-min interval between the two fields of view of Gaia, so folds at this period are aliased by the Gaia scanning pattern.
+
+| star | gaia dr4 source id | claimed period | band | n epochs | refined period d | lafler kinman z | amplitude mag |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PB 6365 | 2533306985471073920 | 54.69 min | g | 397 | 0.03797739 | 22.6 | 0.0577 |
+| PB 6365 | 2533306985471073920 | 54.69 min | r | 384 | 0.0379774 | 15.6 | 0.068 |
+| SBSS 0756+566 | 1081519288218904960 | 2.841 h | g | 1446 | 0.11838419 | 21.7 | 0.0257 |
+| SBSS 0756+566 | 1081519288218904960 | 2.841 h | r | 1844 | 0.11838413 | 86.1 | 0.0748 |
+
+Machine-readable copy: `tables/lightcurve_check_20261210.csv`.
+
+![Light-curve check, 10 December 2026](figures/lightcurve_check_20261210.png)

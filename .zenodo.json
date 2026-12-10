@@ -1,7 +1,7 @@
 {
   "title": "Spurious Parallaxes Dominate Faint Sub-White-Dwarf Variables in Gaia DR4; PB 6365 Recovered and Periodic Signals Found in Known White Dwarfs (AS-043)",
   "upload_type": "dataset",
-  "description": "We audit 1,568 Gaia DR4 white-dwarf, cataclysmic-variable and hot-subdwarf variables and find that 121 of the 131 sources lying below the white-dwarf cooling sequence have unreliable astrometry, 31 of them stars in nearby galaxies or globular clusters, as earlier Gaia white-dwarf work (Gentile Fusillo et al. 2021; Rybizki et al. 2022) leads one to expect. All 12 sources kept after quality cuts are already catalogued white dwarfs or candidates; among them we recover the 54.69-minute rotation of PB 6365 published by Jewett et al. (2024) and the known 55-minute AM CVn star SRGeJ045359.9+622444. We report a 2.841-hour reflection-effect signal in SBSS 0756+566, a candidate post-common-envelope binary, and TESS pulsation candidates at 534 s and 683 s in two DA white dwarfs. Three other reported variables do not exceed the photometric noise for their magnitude. Version 1.1.0 (2026-12-09) carries the revised title and summary and a correction notice with cross-references to earlier work. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-043/",
+  "description": "We audit 1,568 Gaia DR4 white-dwarf, cataclysmic-variable and hot-subdwarf variables and find that 121 of the 131 sources lying below the white-dwarf cooling sequence have unreliable astrometry, 31 of them stars in nearby galaxies or globular clusters, as earlier Gaia white-dwarf work (Gentile Fusillo et al. 2021; Rybizki et al. 2022) leads one to expect. All 12 sources kept after quality cuts are already catalogued white dwarfs or candidates; among them we recover the 54.69-minute rotation of PB 6365 published by Jewett et al. (2024) and the known 55-minute AM CVn star SRGeJ045359.9+622444. We report a 2.841-hour reflection-effect signal in SBSS 0756+566, a candidate post-common-envelope binary, and TESS pulsation candidates at 534 s and 683 s in two DA white dwarfs. Three other reported variables do not exceed the photometric noise for their magnitude. Version 1.2.0 (2026-12-10) adds a light-curve check in which ZTF recovers the periods reported for PB 6365 and SBSS 0756+566. It supersedes version 1.1.0. Full paper: https://slopdealer.com/research/papers/as-043/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -32,5 +32,5 @@
       "scheme": "url"
     }
   ],
-  "publication_date": "2026-12-09"
+  "publication_date": "2026-12-10"
 }
