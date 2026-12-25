@@ -302,13 +302,12 @@ def main() -> int:
     cff = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
     meta_ok = (
         zen.get("license") == "MIT"
-        and zen["creators"][0]["name"] == "Russell, Sean"
+        and zen["creators"][0]["name"] == "Space Dealer"
         and "Slop Dealer Research Institute" in zen["creators"][0]["affiliation"]
-        and "family-names: Russell" in cff
-        and "given-names: Sean" in cff
+        and 'name: "Space Dealer"' in cff
         and "as-043" in cff
     )
-    check("14_metadata_integrity", meta_ok, "Zenodo JSON and CITATION.cff valid for Sean Russell / AS-043 / MIT", results)
+    check("14_metadata_integrity", meta_ok, "Zenodo JSON and CITATION.cff valid for Space Dealer / AS-043 / MIT", results)
 
     # 15. Strict LF line endings across all text files in publication pack
     crlf_files = []

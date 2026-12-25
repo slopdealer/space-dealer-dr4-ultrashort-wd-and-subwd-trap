@@ -3,8 +3,7 @@ title: "Spurious Parallaxes Dominate Faint Sub-White-Dwarf Variables in Gaia DR4
 message: "If you use these Gaia DR4 / ZTF / TESS white-dwarf and compact-binary catalogs, sub-WD spurious-parallax trap audits, or verification scripts, please cite this study."
 type: dataset
 authors:
-  - family-names: Russell
-    given-names: Sean
+  - name: "Space Dealer"
     affiliation: "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia"
 date-released: 2026-12-10
 version: 1.2.0

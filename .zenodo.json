@@ -4,7 +4,7 @@
   "description": "We audit 1,568 Gaia DR4 white-dwarf, cataclysmic-variable and hot-subdwarf variables and find that 121 of the 131 sources lying below the white-dwarf cooling sequence have unreliable astrometry, 31 of them stars in nearby galaxies or globular clusters, as earlier Gaia white-dwarf work (Gentile Fusillo et al. 2021; Rybizki et al. 2022) leads one to expect. All 12 sources kept after quality cuts are already catalogued white dwarfs or candidates; among them we recover the 54.69-minute rotation of PB 6365 published by Jewett et al. (2024) and the known 55-minute AM CVn star SRGeJ045359.9+622444. We report a 2.841-hour reflection-effect signal in SBSS 0756+566, a candidate post-common-envelope binary, and TESS pulsation candidates at 534 s and 683 s in two DA white dwarfs. Three other reported variables do not exceed the photometric noise for their magnitude. Version 1.2.0 (2026-12-10) adds a light-curve check in which ZTF recovers the periods reported for PB 6365 and SBSS 0756+566. It supersedes version 1.1.0. Full paper: https://slopdealer.com/research/papers/as-043/",
   "creators": [
     {
-      "name": "Russell, Sean",
+      "name": "Space Dealer",
       "affiliation": "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
     }
   ],

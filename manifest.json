@@ -1,20 +1,20 @@
 {
   "study_id": "AS-043",
   "repository": "space-dealer-dr4-ultrashort-wd-and-subwd-trap",
-  "author": "Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)",
+  "author": "Space Dealer (Slop Dealer Research Institute, Perth, WA, Australia)",
   "license": "MIT",
   "line_endings": "LF",
   "file_count": 13,
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 2005,
-      "sha256": "08543511ad7761511daef61278c9f8f182f92c127e1c6b757e6e77b5ae7527e4"
+      "bytes": 2004,
+      "sha256": "da70bf5cd33b5916c86f04afe98829d8cab520df1db052de421951592ecd0003"
     },
     {
       "path": "CITATION.cff",
-      "bytes": 716,
-      "sha256": "cb2f570a52d9eb83edd01a47ddacf08ac162036a15a83b4b50fbbd005209e1e8"
+      "bytes": 693,
+      "sha256": "f31fec186f4ff600694ceb037be3579ffa7a3d13ebd2074cac48eab362234244"
     },
     {
       "path": "figures/fig1_wd_hr_diagram_and_subwd_trap.png",
@@ -38,8 +38,8 @@
     },
     {
       "path": "LICENSE",
-      "bytes": 1138,
-      "sha256": "54889e8dc58429e9e9b8c21ccd831db22972f9009477d0301e287ecc8674b131"
+      "bytes": 1124,
+      "sha256": "93c1b643db4249137595eaad91e9b889a0ecd1da0d2f27a8444bc0e15564276e"
     },
     {
       "path": "README.md",
@@ -68,8 +68,8 @@
     },
     {
       "path": "verify_as043.py",
-      "bytes": 15044,
-      "sha256": "06e827858c1b2a5707969996ce74dbea057091e2f0c4de54dd8883bf1a456bf4"
+      "bytes": 15003,
+      "sha256": "ee250ac01aaf378d8465a6ac46bfc7be78caad51ab12e27af1fb51d496f503a7"
     }
   ]
 }
